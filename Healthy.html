@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Modern Healthcare Services and Patient Care</title>
+  <link rel="stylesheet" href="Healthy.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>Modern Healthcare Services and Patient Care</h1>
+      <p class="subtitle">Smart Queue Management, Emergency Alerts, and Daily Health Tips</p>
+    </header>
+
+    <section class="card">
+      <h2>Digital Queue Management</h2>
+
+      <form id="queueForm" class="queue-form">
+        <label for="patientName">Enter Patient Name:</label>
+        <input type="text" id="patientName" placeholder="Enter patient name" required />
+        <button type="submit">Get Token</button>
+      </form>
+
+      <div class="status-box">
+        <p>Currently Serving Token: <span id="queueDisplay">0</span></p>
+        <p>Last Issued Token: <span id="lastToken">0</span></p>
+      </div>
+
+      <div class="button-group">
+        <button id="nextPatientBtn" type="button">Serve Next Patient</button>
+        <button id="clearQueueBtn" type="button">Clear Queue</button>
+      </div>
+
+      <h3>Patient Queue</h3>
+      <ul id="patientList"></ul>
+    </section>
+
+    <section class="card">
+      <h2>Emergency Alert System</h2>
+      <button id="emergencyBtn" type="button">Flag Emergency</button>
+      <p id="emergencyMsg"></p>
+    </section>
+
+    <section class="card">
+      <h2>Daily Health Tip</h2>
+      <p id="healthTip"></p>
+      <button id="newTipBtn" type="button">Show Another Tip</button>
+    </section>
+  </div>
+
+  <script src="Healthy.js"></script>
+</body>
+</html>
